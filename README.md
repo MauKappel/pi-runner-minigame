@@ -16,4 +16,8 @@ make
 
 Press **Up** to start or restart. During play, use **Left** and **Right** to switch lanes, **Up** to jump, and **Down**/**Enter** to duck.
 
-![Gameplay showing a coin above a ramp and two obstacles in the right lane](screenshot.png)
+## Screenshot
+
+<p align="center">
+  <img src="screenshot.png" alt="Gameplay showing a coin above a ramp and two obstacles in the right lane">
+</p>
